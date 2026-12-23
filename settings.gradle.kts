@@ -24,16 +24,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "AutoClicky"
 include(":app")
-
-// Vendored from Smart AutoClicker (Klick'r) - see THIRD_PARTY_NOTICES.md
-include(":core:common:base")
-include(":core:common:settings")
-include(":core:common:actions")
-include(":core:dumb")
-include(":core:common:bitmaps")
-include(":core:common:display")
-include(":core:common:ui")
-include(":core:common:overlays")
-include(":core:common:permissions")
-
- 

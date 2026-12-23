@@ -22,8 +22,7 @@ import java.util.Properties
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
-    alias(libs.plugins.google.ksp)
-    alias(libs.plugins.google.dagger.hilt)
+    alias(libs.plugins.kotlin.serialization)
 }
 
 /*
@@ -68,10 +67,9 @@ android {
         applicationId = "nl.tartaruzz.autoclicky"
         minSdk = 36
         targetSdk = 37
-        versionCode = 16
-        versionName = "1.3.0"
+        versionCode = 17
+        versionName = "2.0.0"
 
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     signingConfigs {
@@ -88,6 +86,10 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Installs next to the released app, which is signed with another key.
+            applicationIdSuffix = ".debug"
+        }
         release {
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
@@ -105,17 +107,16 @@ android {
     }
     buildFeatures {
         compose = true
+        aidl = true
+        buildConfig = true
     }
 }
 
 dependencies {
-    // Vendored Smart AutoClicker (Klick'r) clicking engine, see THIRD_PARTY_NOTICES.md
-    implementation(project(":core:dumb"))
-    implementation(project(":core:common:actions"))
-    implementation(project(":core:common:base"))
     implementation(libs.kotlinx.coroutines.core)
-    implementation(libs.google.dagger.hilt)
-    ksp(libs.google.dagger.hilt.compiler)
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.shizuku.api)
+    implementation(libs.shizuku.provider)
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
@@ -126,10 +127,5 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     testImplementation(libs.junit)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
-    androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(libs.androidx.junit)
-    debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

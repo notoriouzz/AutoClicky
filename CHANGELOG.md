@@ -2,6 +2,30 @@
 
 Alle noemenswaardige wijzigingen aan AutoClicky worden hier bijgehouden.
 
+## 2.0.0
+
+De app is van de grond af opnieuw opgebouwd. **Opnames uit eerdere versies gaan niet mee.**
+
+### Opnemen
+- Eén opnameknop voor tikken, vegen, lang drukken en gebaren met meerdere vingers.
+- Exact opnemen via Shizuku: de app waarin je opneemt blijft gewoon reageren.
+- Zonder Shizuku controleert de app of elk doorgestuurd gebaar is aangekomen en herhaalt het zo nodig. Ook tikken vlak
+  na een veeg worden opgenomen.
+- Aftellen, pauzeren, zichtbare aanrakingen, stilte wegknippen en stoppen met volume omlaag.
+
+### Afspelen
+- Elke actie heeft een vast moment op de tijdlijn, zodat vertragingen niet meer optellen.
+- Snelheid van 0,5× tot 4×, elk aantal herhalingen, pauze tussen rondes en willekeurige variatie.
+- Een opname zet je in de app klaar. Afspelen start je zelf met de zwevende balk, in de app waar je hem nodig hebt.
+
+### Bewerken en bewaren
+- Wachttijd, duur en positie van een actie aanpassen; acties verplaatsen, dupliceren en verwijderen; ongedaan maken.
+- Opnames exporteren en importeren.
+- Niets wordt nog automatisch verwijderd. Vastpinnen is daardoor vervallen.
+
+### Uiterlijk
+- Nieuw logo en ontwerp, licht en donker, in het Nederlands en Engels.
+
 ## 1.3.0
 
 ### Opname

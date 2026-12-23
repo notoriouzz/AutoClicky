@@ -1,32 +1,32 @@
-/*
- * SPDX-License-Identifier: GPL-3.0-or-later
- *
- * Copyright (C) 2026 AutoClicky contributors
- *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU General Public License as published by
- * the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
- *
- * This program is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- * GNU General Public License for more details.
- *
- * You should have received a copy of the GNU General Public License
- * along with this program.  If not, see <http://www.gnu.org/licenses/>.
- */
-
+/* SPDX-License-Identifier: GPL-3.0-or-later */
 package nl.tartaruzz.autoclicky
 
 import android.app.Application
-import dagger.hilt.android.HiltAndroidApp
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.launch
+import nl.tartaruzz.autoclicky.model.RecordingStore
+import nl.tartaruzz.autoclicky.service.Automation
+import nl.tartaruzz.autoclicky.shell.ShizukuGate
+import java.io.File
 
-/**
- * Application entry point.
- *
- * Hilt is required by the vendored Smart AutoClicker (Klick'r) clicking engine, which is built around
- * `@Inject` constructors and `@InstallIn(SingletonComponent::class)` modules.
- */
-@HiltAndroidApp
-class AutoClickyApplication : Application()
+/** Holds what the screens and the accessibility service share. */
+class AutoClickyApplication : Application() {
+    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    val store by lazy { RecordingStore(File(filesDir, "recordings")) }
+    val settings by lazy { SettingsStore(this) }
+    val shizuku by lazy { ShizukuGate(this) }
+
+    /** Recording and playing, null while the accessibility service is off. */
+    val automation = MutableStateFlow<Automation?>(null)
+
+    /** The floating bar would only be in the way above the app's own screens. */
+    val isOpen = MutableStateFlow(false)
+
+    override fun onCreate() {
+        super.onCreate()
+        scope.launch { store.load() }
+    }
+}
