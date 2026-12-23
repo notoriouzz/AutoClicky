@@ -1,0 +1,24 @@
+Doe iets één keer op je scherm, en AutoClicky herhaalt het voor je. De app neemt tikken, vegen, lang drukken en gebaren met meerdere vingers op in elke app en speelt ze precies zo af.
+
+<b>Wat de app doet</b>
+<ul>
+<li>Eén opnameknop voor elke aanraking, met aftellen en pauzeren</li>
+<li>Zet een opname klaar en start hem zelf, in de app waar je hem nodig hebt</li>
+<li>Snelheid van 0,5× tot 4×, elk aantal rondes of eindeloos, met willekeurige variatie als je wilt</li>
+<li>Acties aanpassen, verplaatsen, dupliceren of verwijderen, en ongedaan maken</li>
+<li>Stop door het scherm aan te raken, met volume omlaag, of door het scherm uit te zetten</li>
+<li>Opnames exporteren en importeren. Niets wordt automatisch verwijderd</li>
+<li>Licht en donker thema, Nederlands en Engels</li>
+</ul>
+
+<b>Exact opnemen met Shizuku</b>
+Met de gratis app Shizuku blijft de app waarin je opneemt gewoon reageren. Zonder Shizuku geeft AutoClicky elk gebaar door nadat je je vinger optilt.
+
+<b>Privacy</b>
+AutoClicky heeft geen internettoegang, geen accounts, geen advertenties en geen statistieken. De app kan niet lezen wat er op je scherm staat.
+
+<b>Toegankelijkheid</b>
+Op Android kan een app alleen via toegankelijkheid aanrakingen uitvoeren in andere apps. AutoClicky gebruikt die toegang om je opnames af te spelen, de zwevende balk te tonen en te stoppen met volume omlaag. Je zet hem zelf aan en kunt hem altijd uitzetten.
+
+<b>Goed om te weten</b>
+Shizuku moet je na elke herstart van je telefoon opnieuw starten. Een opname speelt af in de schermstand waarin je hem opnam.

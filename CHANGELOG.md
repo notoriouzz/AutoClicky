@@ -1,51 +1,26 @@
 # Changelog
 
-Alle noemenswaardige wijzigingen aan AutoClicky worden hier bijgehouden.
+## v2.0.0 rebuilt from scratch
 
-## 2.0.0
+**Recordings from earlier versions don't come along.**
 
-De app is van de grond af opnieuw opgebouwd. **Opnames uit eerdere versies gaan niet mee.**
+- One record button for taps, swipes, long presses and gestures with several fingers.
+- Exact recording with Shizuku: the app you record in keeps responding normally.
+- Without Shizuku, AutoClicky checks that each forwarded gesture has arrived and repeats it when needed. Taps right after a swipe are recorded too.
+- Countdown, pause, visible touches, cutting silence, and stopping with volume down.
+- Every action has a fixed moment on the timeline, so delays no longer add up.
+- Speed from 0.5× to 4×, any number of rounds, a pause between rounds, and random variation.
+- You get a recording ready in the app and start it yourself with the floating bar, in the app where you need it.
+- Editing: change the wait, duration and position of an action, move, duplicate and delete actions, and undo.
+- Export and import recordings.
+- Nothing is deleted automatically anymore, so pinning is gone.
+- New logo and design, light and dark, in English and Dutch.
 
-### Opnemen
-- Eén opnameknop voor tikken, vegen, lang drukken en gebaren met meerdere vingers.
-- Exact opnemen via Shizuku: de app waarin je opneemt blijft gewoon reageren.
-- Zonder Shizuku controleert de app of elk doorgestuurd gebaar is aangekomen en herhaalt het zo nodig. Ook tikken vlak
-  na een veeg worden opgenomen.
-- Aftellen, pauzeren, zichtbare aanrakingen, stilte wegknippen en stoppen met volume omlaag.
+## v1.3.0 recording in any app
 
-### Afspelen
-- Elke actie heeft een vast moment op de tijdlijn, zodat vertragingen niet meer optellen.
-- Snelheid van 0,5× tot 4×, elk aantal herhalingen, pauze tussen rondes en willekeurige variatie.
-- Een opname zet je in de app klaar. Afspelen start je zelf met de zwevende balk, in de app waar je hem nodig hebt.
-
-### Bewerken en bewaren
-- Wachttijd, duur en positie van een actie aanpassen; acties verplaatsen, dupliceren en verwijderen; ongedaan maken.
-- Opnames exporteren en importeren.
-- Niets wordt nog automatisch verwijderd. Vastpinnen is daardoor vervallen.
-
-### Uiterlijk
-- Nieuw logo en ontwerp, licht en donker, in het Nederlands en Engels.
-
-## 1.3.0
-
-### Opname
-- Universele tapregistratie: meldt een app geen touchpositie (games, canvas, WebViews, Samsung-toestellen), dan schakelt
-  de opname automatisch over naar een relay-overlay die de aanrakingen ontvangt en terugstuurt naar de app.
-- De Stop-knop is vervangen door een ✕ die precies onder het knipperende rode REC-punt staat.
-- Een opname wordt bij het tikken op ✕ automatisch opgeslagen (**Recording saved**); bij 0 acties wordt niets opgeslagen
-  (**No taps recorded**) en is de nieuwe opname direct de opname die **PLAY** afspeelt.
-
-### Opslag
-- Opnames kunnen in het hoofdmenu worden vastgepind (📌); de status blijft behouden na herstart.
-- Er worden maximaal vijf niet-vastgepinde opnames bewaard: de oudste wordt automatisch verwijderd. Vastgepinde opnames
-  en de actief geselecteerde opname worden nooit automatisch verwijderd.
-
-### Playback
-- Tijdens het afspelen verschijnt een dunne, langzaam knipperende groene rand (met subtiele gloed) rondom het scherm,
-  plus een kleine groene ▶-indicator.
-- Het floating menu verbergt zich tijdens het afspelen; de ▶-indicator is puur visueel en onderschept geen aanrakingen.
-- Elke fysieke aanraking stopt het afspelen onmiddellijk; ook het uitschakelen van het scherm stopt het afspelen.
-- De eigen, automatisch geïnjecteerde aanrakingen stoppen het afspelen niet.
-
-### Overig
-- Het floating menu heeft geen Stop-knop meer (deze was niet langer nodig).
+- When an app reports no touch position (games, canvas, web views, Samsung phones), recording switches to a window that receives the touches and sends them back to the app.
+- The Stop button became an ✕, right below the blinking red REC dot.
+- A recording is saved automatically when you tap the ✕, and is the one that PLAY starts. Without any action, nothing is saved.
+- Pin recordings in the main menu. At most five unpinned recordings are kept, the oldest is removed first.
+- A thin green frame and a small ▶ show that a recording is playing. The floating menu hides itself meanwhile and no longer has a Stop button.
+- Any touch by you, or turning the screen off, stops the playback at once.

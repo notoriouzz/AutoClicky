@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="512" height="512">
+  <title>AutoClicky</title>
+  <rect width="72" height="72" rx="16" fill="#3D5AFE"/>
+  <g transform="translate(-13.5 -19.5)" fill="none" stroke="#FFF" stroke-width="8">
+    <circle cx="47" cy="56" r="16.5"/>
+    <path d="M63.5 38V72.5" stroke-linecap="round"/>
+    <circle cx="47" cy="56" r="6.5" fill="#FF5A4F" stroke="none"/>
+  </g>
+</svg>

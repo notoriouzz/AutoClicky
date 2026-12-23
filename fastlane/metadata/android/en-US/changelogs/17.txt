@@ -1,0 +1,1 @@
+Rebuilt from scratch: exact recording with Shizuku, playback that stays in time, editing, export and import, and a new design. You get a recording ready and start it with the floating bar. Recordings from earlier versions don't come along.

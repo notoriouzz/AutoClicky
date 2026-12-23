@@ -1,0 +1,24 @@
+Do something once on your screen, and AutoClicky repeats it for you. It records taps, swipes, long presses and gestures with several fingers in any app and plays them back exactly.
+
+<b>What it does</b>
+<ul>
+<li>One record button for every kind of touch, with countdown and pause</li>
+<li>Get a recording ready and start it yourself, in the app where you need it</li>
+<li>Speed from 0.5× to 4×, any number of rounds or endless, with optional random variation</li>
+<li>Change, move, duplicate or delete actions, with undo</li>
+<li>Stop by touching the screen, with volume down, or by turning the screen off</li>
+<li>Export and import recordings. Nothing is deleted automatically</li>
+<li>Light and dark theme, English and Dutch</li>
+</ul>
+
+<b>Exact recording with Shizuku</b>
+With the free app Shizuku, the app you record in keeps responding normally. Without Shizuku, AutoClicky passes on each gesture after you lift your finger.
+
+<b>Privacy</b>
+AutoClicky has no internet permission, no accounts, no ads and no analytics. It can't read what is on your screen.
+
+<b>Accessibility access</b>
+Android only lets an app perform touches in other apps through accessibility access. AutoClicky uses it to play your recordings, to show the floating bar and to stop with volume down. You turn it on yourself and can turn it off at any time.
+
+<b>Good to know</b>
+Shizuku has to be started again after each restart of your phone. A recording plays in the orientation in which you recorded it.
