@@ -40,4 +40,4 @@ Keep a safe copy of the key and its password. Losing the key means that nobody c
 1. Raise `versionCode` and set `versionName` in `app/build.gradle.kts`. Add `fastlane/metadata/android/<language>/changelogs/<versionCode>.txt`.
 2. Run the build command above and check recording and playing on a phone with the release build.
 3. Update the [changelog](../CHANGELOG.md), and the screenshots in `fastlane/metadata/android` when the screens have changed.
-4. Create a GitHub release with a version tag. Name the APK `AutoClicky.apk` and put the SHA-256 in the release notes.
+4. Create a GitHub release with a version tag. Name the APK `AutoClicky.apk`, because the download link in the README depends on that name. Put the SHA-256 in the release notes.

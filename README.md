@@ -11,7 +11,7 @@
   <a href="#install"><img src="https://img.shields.io/badge/Platform-Android%2016%2B-3DDC84" alt="Platform: Android 16 or newer"></a>
   <a href="docs/DEVELOPMENT.md"><img src="https://img.shields.io/badge/Language-Kotlin-7F52FF" alt="Language: Kotlin"></a>
   <a href="#privacy"><img src="https://img.shields.io/badge/Internet%20permission-none-1F5F5B" alt="No internet permission"></a>
-  <a href="https://github.com/notoriouzz/AutoClicky/releases/latest"><img src="https://img.shields.io/badge/Download-APK-3D5AFE" alt="Download the APK"></a>
+  <a href="https://github.com/notoriouzz/AutoClicky/releases/latest/download/AutoClicky.apk"><img src="https://img.shields.io/badge/Download-APK-3D5AFE" alt="Download the APK"></a>
 </p>
 
 ---
@@ -38,7 +38,7 @@ The [user guide](USER_GUIDE.md) explains how everything works.
 
 ## Install
 
-1. On your Android phone (Android 16 or newer), tap the **Download** badge above and download the APK from the latest release.
+1. On your Android phone (Android 16 or newer), tap the **Download** badge above. You can also open the [latest release](https://github.com/notoriouzz/AutoClicky/releases/latest) and download **AutoClicky.apk**.
 2. Open the file. Android may ask you to allow installing apps from this source. Google Play Protect may warn about an unknown app, because AutoClicky doesn't come from the Play Store.
 3. Open **AutoClicky** and tap **Open settings**. Turn on **accessibility access** for AutoClicky, because Android only lets an app perform touches in other apps that way.
 4. **Is the switch grey, or does Android say "Restricted setting"?** Open the phone's Settings → Apps → AutoClicky, tap **⋮** at the top right and choose **Allow restricted settings**. Then try step 3 again.
